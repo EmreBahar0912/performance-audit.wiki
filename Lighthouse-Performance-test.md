@@ -2,12 +2,13 @@
 <img width="968" height="388" alt="image" src="https://github.com/user-attachments/assets/339861d7-4b7d-4183-908f-5c0442ada35a" />
 <img width="959" height="300" alt="image" src="https://github.com/user-attachments/assets/bd133c7f-07c1-44f6-9ed4-d0fecae401dc" />
 
-# Diagnostics
+## Diagnostics
 <img width="968" height="465" alt="image" src="https://github.com/user-attachments/assets/f14979b4-add8-49dd-b264-a80d1f8ff21a" />
 
 ### Wat is het?
 Dit is het Diagnostics-gedeelte van een Lighthouse performance-rapport. Lighthouse is een geautomatiseerd tool van Google (ingebouwd in Chrome DevTools) dat websites analyseert op snelheid, toegankelijkheid en best practices.
 
+## Mobile test
 **1. Minimize main-thread work - _15.4 s_**
 
 De main thread is de kern van de browser die verantwoordelijk is voor het verwerken van JavaScript, het renderen van de pagina en het afhandelen van gebruikersinteracties. Als deze thread overbelast is, dan bevriest de pagina en reageert niet op klikken of scrolls.
@@ -107,3 +108,9 @@ Dit is de detailuitwerking van het "Minimize main-thread work"-probleem. De 15.4
 
 - Splits lange taken op in kleinere stukken via setTimeout bijvoorbeeld
 - Gebruik de Performance-tab in Chrome DevTools om te identificeren welke specifieke taken het langst duren
+
+## Desktop test
+<img width="969" height="380" alt="image" src="https://github.com/user-attachments/assets/fe6a6172-01df-4b94-a10a-63b2da4a4159" />
+<img width="961" height="289" alt="image" src="https://github.com/user-attachments/assets/35437cd0-c000-4132-aa1e-192028850c78" />
+
+### Verschil mobile & desktop
