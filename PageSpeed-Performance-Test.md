@@ -8,10 +8,10 @@ De TTFB van 1.9s is iets wat Lighthouse niet direct rapporteert maar CWV wel, di
 
 - CLS was in Lighthouse 0.003 (groen), maar in PageSpeed 0.23 (bijna rood). Groot verschil.
 
-- LCP was in Lighthouse 2.3s, in PageSpeed 2.8s — beide matig maar PageSpeed is slechter.
+- LCP was in Lighthouse 2.3s, in PageSpeed 2.8s - beide matig maar PageSpeed is slechter.
 
-- FCP was in Lighthouse 1.9s, in PageSpeed 2.1s — vergelijkbaar, beide matig.
+- FCP was in Lighthouse 1.9s, in PageSpeed 2.1s - vergelijkbaar, beide matig.
 
-- TTFB staat alleen in PageSpeed (1.9s, rood) — Lighthouse rapporteerde dit niet.
+- TTFB staat alleen in PageSpeed (1.9s, rood) - Lighthouse rapporteerde dit niet.
 
-- INP staat alleen in PageSpeed (102ms, groen) — Lighthouse test dit niet.
+- INP staat alleen in PageSpeed (102ms, groen) - Lighthouse test dit niet.
