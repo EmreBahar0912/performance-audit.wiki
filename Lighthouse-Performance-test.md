@@ -108,9 +108,3 @@ Dit is de detailuitwerking van het "Minimize main-thread work"-probleem. De 15.4
 
 - Splits lange taken op in kleinere stukken via setTimeout bijvoorbeeld
 - Gebruik de Performance-tab in Chrome DevTools om te identificeren welke specifieke taken het langst duren
-
-## Desktop test
-<img width="969" height="380" alt="image" src="https://github.com/user-attachments/assets/fe6a6172-01df-4b94-a10a-63b2da4a4159" />
-<img width="961" height="289" alt="image" src="https://github.com/user-attachments/assets/35437cd0-c000-4132-aa1e-192028850c78" />
-
-### Verschil mobile & desktop
